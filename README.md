@@ -69,7 +69,7 @@ Ouvrir les deux notebooks dans `notebooks/P1/`. Les exemples contiennent leurs p
 
 Ce premier projet constitue un socle pour la poursuite du parcours : structurer, sélectionner, transformer et contrôler des données avant de mener des analyses plus complexes.
 
-**Projet suivant :** [P02 — Academy · EdStats](https://github.com/wahid-nejjam/academy-analyse-education)
+**Projet suivant :** [P02 — Academy · EdStats](https://github.com/wahid-nejjam/P02-academy-analyse-education)
 
 [Retour au portfolio Data Engineer](https://github.com/wahid-nejjam/wahid-nejjam/tree/main/02-Informatique/Data-Engineer)
 
